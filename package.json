@@ -13,7 +13,7 @@
     "dayjs": "^1.11.13",
     "isomorphic-dompurify": "^2.26.0",
     "microcms-js-sdk": "^3.2.0",
-    "next": "^15.3.5",
+    "next": "15.3.8",
     "nextjs-basic-auth-middleware": "^3.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
